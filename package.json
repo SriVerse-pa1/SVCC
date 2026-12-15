@@ -1,0 +1,19 @@
+{
+  "name": "svcc-45-auracold",
+  "version": "1.0.0",
+  "description": "SVCC-45 (AuraCold) — Smart Vaccine Cold Chain Carrier Companion App",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "concurrently \"npm start --prefix backend\" \"npm run dev --prefix frontend\"",
+    "backend": "npm start --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "cap:sync": "npm run cap:sync --prefix frontend",
+    "cap:open": "npm run cap:open --prefix frontend",
+    "seed:real": "npm run seed:real --prefix backend",
+    "check-link": "node backend/scripts/check-esp32-link.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.4"
+  }
+}
